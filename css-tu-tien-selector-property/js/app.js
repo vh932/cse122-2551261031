@@ -59,6 +59,10 @@
     modalTotalQi: document.getElementById('modal-total-qi'),
     modalCompletedCount: document.getElementById('modal-completed-count'),
     realmLadder: document.getElementById('realm-ladder'),
+    openTangKinhCac: document.getElementById('open-tang-kinh-cac'),
+    closeTangKinhCac: document.getElementById('close-tang-kinh-cac'),
+    tangKinhCacModal: document.getElementById('tang-kinh-cac-modal'),
+    tangKinhCacGrid: document.getElementById('tang-kinh-cac-grid'),
     btnResetProgress: document.getElementById('btn-reset-progress'),
 
     trackCountBadge: document.getElementById('track-count-badge'),
@@ -243,9 +247,7 @@
         <span class="lesson-seal">${isCompleted ? '💠' : '○'}</span>
       `;
       btn.addEventListener('click', () => {
-        state.activeIndex[state.activeTrack] = index;
-        saveState();
-        renderAll();
+        navigate(`#/bai-hoc/${lesson.id}`);
       });
       li.appendChild(btn);
       el.lessonList.appendChild(li);
@@ -505,18 +507,128 @@
     });
   }
 
+  function getFirstLessonId() {
+    return LESSONS.selector[0]?.id || 'sel-1';
+  }
+
+  function findLessonById(rawId) {
+    const normalized = rawId
+      .replace(/^selector-/, 'sel-')
+      .replace(/^property-/, 'prop-');
+    for (const track of ['selector', 'property']) {
+      const list = LESSONS[track] || [];
+      const index = list.findIndex((l) => l.id === rawId || l.id === normalized);
+      if (index !== -1) {
+        return { track, index, lesson: list[index] };
+      }
+    }
+    return null;
+  }
+
+  function navigate(hash) {
+    if (window.location.hash === hash) {
+      handleRoute();
+    } else {
+      window.location.hash = hash;
+    }
+  }
+
+  function renderTangKinhCacModal() {
+    const currentLesson = getCurrentLesson();
+    const tracks = [
+      { key: 'selector', title: '👁️ Hệ Thần Thức (CSS Selectors)' },
+      { key: 'property', title: '⚡ Hệ Pháp Quyết (CSS Properties)' }
+    ];
+
+    el.tangKinhCacGrid.innerHTML = '';
+    tracks.forEach(({ key, title }) => {
+      const section = document.createElement('section');
+      section.className = 'library-track-section';
+
+      const heading = document.createElement('h3');
+      heading.textContent = title;
+      section.appendChild(heading);
+
+      const ul = document.createElement('ul');
+      ul.className = 'library-list';
+
+      (LESSONS[key] || []).forEach((lesson) => {
+        const isDone = state.completedIds.includes(lesson.id);
+        const isCurrent = currentLesson && currentLesson.id === lesson.id;
+
+        const li = document.createElement('li');
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `library-item${isCurrent ? ' active' : ''}`;
+        btn.innerHTML = `
+          <span class="library-item-title">${isDone ? '💠' : '○'} ${escapeHtml(lesson.title)}</span>
+          <span class="library-item-meta">+${lesson.reward} LL</span>
+        `;
+        btn.addEventListener('click', () => {
+          navigate(`#/bai-hoc/${lesson.id}`);
+        });
+        li.appendChild(btn);
+        ul.appendChild(li);
+      });
+
+      section.appendChild(ul);
+      el.tangKinhCacGrid.appendChild(section);
+    });
+  }
+
+  function handleRoute() {
+    const rawHash = window.location.hash || '';
+    const path = rawHash.replace(/^#/, '');
+
+    if (path === '' || path === '/') {
+      el.tangKinhCacModal.hidden = true;
+      renderAll();
+      return;
+    }
+
+    if (path === '/he-than-thuc' || path === '/he-phap-quyet') {
+      el.tangKinhCacModal.hidden = true;
+      state.activeTrack = path === '/he-than-thuc' ? 'selector' : 'property';
+      saveState();
+      renderAll();
+      return;
+    }
+
+    if (path === '/tang-kinh-cac') {
+      renderAll();
+      renderTangKinhCacModal();
+      el.tangKinhCacModal.hidden = false;
+      return;
+    }
+
+    if (path.startsWith('/bai-hoc/')) {
+      const id = decodeURIComponent(path.slice('/bai-hoc/'.length));
+      const found = findLessonById(id);
+      if (found) {
+        el.tangKinhCacModal.hidden = true;
+        state.activeTrack = found.track;
+        state.activeIndex[found.track] = found.index;
+        saveState();
+        renderAll();
+        return;
+      }
+    }
+
+    // Invalid or unknown hash: redirect to first lesson
+    window.location.hash = `#/bai-hoc/${getFirstLessonId()}`;
+  }
+
   function goToNextLesson() {
     const list = getCurrentLessons();
     const cur = state.activeIndex[state.activeTrack] || 0;
+    let nextLesson;
     if (cur < list.length - 1) {
-      state.activeIndex[state.activeTrack] = cur + 1;
+      nextLesson = list[cur + 1];
     } else {
       const otherTrack = state.activeTrack === 'selector' ? 'property' : 'selector';
-      state.activeTrack = otherTrack;
-      state.activeIndex[otherTrack] = 0;
+      nextLesson = LESSONS[otherTrack]?.[0];
     }
-    saveState();
-    renderAll();
+    navigate(`#/bai-hoc/${nextLesson ? nextLesson.id : getFirstLessonId()}`);
   }
 
   function renderAll() {
@@ -530,10 +642,8 @@
   el.tabs.forEach((tab) => {
     tab.addEventListener('click', () => {
       const track = tab.dataset.track;
-      if (track && track !== state.activeTrack) {
-        state.activeTrack = track;
-        saveState();
-        renderAll();
+      if (track) {
+        navigate(track === 'selector' ? '#/he-than-thuc' : '#/he-phap-quyet');
       }
     });
   });
@@ -595,6 +705,23 @@
     }
   });
 
+  el.openTangKinhCac.addEventListener('click', () => {
+    navigate('#/tang-kinh-cac');
+  });
+
+  function closeTangKinhCac() {
+    const cur = getCurrentLesson();
+    navigate(`#/bai-hoc/${cur ? cur.id : getFirstLessonId()}`);
+  }
+
+  el.closeTangKinhCac.addEventListener('click', closeTangKinhCac);
+
+  el.tangKinhCacModal.addEventListener('click', (e) => {
+    if (e.target === el.tangKinhCacModal) {
+      closeTangKinhCac();
+    }
+  });
+
   el.btnCloseBreakthrough.addEventListener('click', () => {
     el.breakthroughOverlay.hidden = true;
   });
@@ -603,10 +730,15 @@
     if (window.confirm('Bạn có chắc muốn Trùng Tu (xóa toàn bộ Linh Lực và tiến độ)?')) {
       state = defaultState();
       saveState();
-      renderAll();
+      navigate(`#/bai-hoc/${getFirstLessonId()}`);
     }
   });
 
-  // Boot
-  renderAll();
+  // Hash Routing Listeners & Boot
+  window.addEventListener('hashchange', handleRoute);
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', handleRoute);
+  } else {
+    handleRoute();
+  }
 })();

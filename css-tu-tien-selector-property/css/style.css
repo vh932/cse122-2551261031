@@ -1076,6 +1076,94 @@ body {
   font-size: 0.94rem;
 }
 
+/* Tàng Kinh Các Modal */
+.hud-library-btn {
+  border-color: var(--border-jade);
+  color: var(--jade-400);
+}
+
+.hud-library-btn:hover {
+  background: rgba(45, 212, 191, 0.14);
+  color: #f0fdfa;
+}
+
+.modal-card--wide {
+  max-width: 860px;
+}
+
+.library-tracks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.library-track-section {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 0.9rem;
+}
+
+.library-track-section h3 {
+  margin: 0 0 0.7rem;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  color: var(--gold-300);
+}
+
+.library-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.library-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0.55rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid transparent;
+  background: rgba(255, 255, 255, 0.02);
+  color: var(--text-secondary);
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.82rem;
+  transition: all 0.2s ease;
+}
+
+.library-item:hover {
+  background: rgba(45, 212, 191, 0.1);
+  color: var(--text-primary);
+  border-color: var(--border-jade);
+}
+
+.library-item.active {
+  border-color: var(--gold-400);
+  background: rgba(251, 191, 36, 0.12);
+  color: #fef3c7;
+}
+
+.library-item-title {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.library-item-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--jade-400);
+  white-space: nowrap;
+}
+
 /* Responsive */
 @media (max-width: 1080px) {
   .cultivation-arena {
@@ -1097,7 +1185,8 @@ body {
     grid-template-columns: 1fr;
   }
 
-  .realm-summary {
+  .realm-summary,
+  .library-tracks {
     grid-template-columns: 1fr;
   }
 }

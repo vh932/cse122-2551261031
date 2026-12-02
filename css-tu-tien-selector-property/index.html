@@ -66,6 +66,10 @@
     </nav>
 
     <div class="cultivator-hud">
+      <button type="button" class="btn btn-ghost hud-library-btn" id="open-tang-kinh-cac" title="Mở Tàng Kinh Các (Toàn bộ bí kíp)">
+        📚 Tàng Kinh Các
+      </button>
+
       <button type="button" class="realm-badge" id="open-realm-modal" title="Xem Cảnh Giới Tu Tiên">
         <span class="realm-emblem" id="hud-realm-icon">🌱</span>
         <div class="realm-info">
@@ -213,6 +217,21 @@
       </div>
 
       <ol class="realm-ladder" id="realm-ladder"></ol>
+    </div>
+  </div>
+
+  <!-- Modal Tàng Kinh Các (Toàn bộ Bí Kíp) -->
+  <div class="modal-backdrop" id="tang-kinh-cac-modal" hidden role="dialog" aria-modal="true" aria-labelledby="tang-kinh-cac-title">
+    <div class="modal-card modal-card--wide">
+      <div class="modal-header">
+        <div>
+          <h2 id="tang-kinh-cac-title">📚 Tàng Kinh Các — Toàn Bộ Bí Kíp</h2>
+          <p class="modal-sub">Chọn bất kỳ bí kíp nào từ Hệ Thần Thức hoặc Hệ Pháp Quyết để tu luyện ngay</p>
+        </div>
+        <button type="button" class="icon-btn" id="close-tang-kinh-cac" aria-label="Đóng Tàng Kinh Các">✕</button>
+      </div>
+
+      <div class="library-tracks" id="tang-kinh-cac-grid"></div>
     </div>
   </div>
 
