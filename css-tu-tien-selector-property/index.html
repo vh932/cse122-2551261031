@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vạn Pháp Quy Tông — CSS Tu Tiên Lộ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Serif:ital,wght@0,500;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Ambient Spirit Qi Background -->
+  <div class="qi-backdrop" aria-hidden="true">
+    <div class="qi-orb qi-orb--jade"></div>
+    <div class="qi-orb qi-orb--gold"></div>
+    <div class="qi-orb qi-orb--crimson"></div>
+    <div class="bagua-watermark"></div>
+  </div>
+
+  <!-- Top Cultivation Header -->
+  <header class="cultivation-header">
+    <div class="brand">
+      <div class="brand-seal" aria-hidden="true">道</div>
+      <div class="brand-text">
+        <h1>Vạn Pháp Quy Tông</h1>
+        <p class="brand-subtitle">CSS Tu Tiên Lộ — Ngộ Đạo Selector &amp; Pháp Quyết</p>
+      </div>
+    </div>
+
+    <nav class="path-tabs" role="tablist" aria-label="Hệ thống tu luyện">
+      <button
+        type="button"
+        class="path-tab active"
+        role="tab"
+        aria-selected="true"
+        data-track="selector"
+        id="tab-selector"
+      >
+        <span class="tab-icon">👁️</span>
+        <span class="tab-label">
+          <strong>Hệ Thần Thức</strong>
+          <small>CSS Selectors</small>
+        </span>
+        <span class="tab-progress" id="progress-selector">0/0</span>
+      </button>
+
+      <button
+        type="button"
+        class="path-tab"
+        role="tab"
+        aria-selected="false"
+        data-track="property"
+        id="tab-property"
+      >
+        <span class="tab-icon">⚡</span>
+        <span class="tab-label">
+          <strong>Hệ Pháp Quyết</strong>
+          <small>CSS Properties</small>
+        </span>
+        <span class="tab-progress" id="progress-property">0/0</span>
+      </button>
+    </nav>
+
+    <div class="cultivator-hud">
+      <button type="button" class="realm-badge" id="open-realm-modal" title="Xem Cảnh Giới Tu Tiên">
+        <span class="realm-emblem" id="hud-realm-icon">🌱</span>
+        <div class="realm-info">
+          <span class="realm-name" id="hud-realm-name">Luyện Khí Tầng 1</span>
+          <div class="qi-bar-wrap" aria-label="Thanh Linh Lực">
+            <div class="qi-bar-fill" id="hud-qi-bar" style="width: 0%"></div>
+          </div>
+        </div>
+        <span class="qi-points" id="hud-qi-points">0 Linh Lực</span>
+      </button>
+
+      <button type="button" class="icon-btn" id="btn-reset-progress" title="Trùng Tu (Xóa tiến độ)">
+        ↺
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Cultivation Workspace -->
+  <main class="cultivation-arena">
+    <!-- Left Sidebar: Tàng Thư Các (Lesson List) -->
+    <aside class="tome-sidebar" aria-label="Danh sách Bí Kíp">
+      <div class="panel-header">
+        <h2>📜 Tàng Thư Các</h2>
+        <span class="badge-count" id="track-count-badge">0 chương</span>
+      </div>
+      <ul class="lesson-list" id="lesson-list"></ul>
+    </aside>
+
+    <!-- Center: Bí Kíp & Trận Pháp Sa Bàn -->
+    <section class="practice-stage" aria-label="Khu vực luyện công">
+      <!-- Lesson Lore & Objective Card -->
+      <article class="scroll-card">
+        <div class="scroll-meta">
+          <span class="lesson-pill" id="lesson-chapter-tag">Chương 1</span>
+          <span class="lesson-reward" id="lesson-reward-tag">+100 Linh Lực</span>
+          <span class="lesson-status-tag" id="lesson-status-tag">Chưa Ngộ Đạo</span>
+        </div>
+        <h2 class="lesson-title" id="lesson-title">Đang tải bí kíp...</h2>
+        <p class="lesson-lore" id="lesson-lore"></p>
+        <div class="lesson-objective">
+          <span class="obj-label">🎯 Mục Tiêu:</span>
+          <span id="lesson-objective-text"></span>
+        </div>
+
+        <div class="hint-drawer" id="hint-drawer" hidden>
+          <span class="hint-icon">🔮</span>
+          <div class="hint-content" id="lesson-hint-text"></div>
+        </div>
+      </article>
+
+      <!-- Dual View: DOM Structure & Isolated Sandbox -->
+      <div class="formation-grid">
+        <!-- HTML DOM Structure Inspector -->
+        <div class="formation-panel dom-panel">
+          <div class="panel-header">
+            <h3>🌿 Linh Mạch Đồ (HTML DOM)</h3>
+            <span class="panel-sub">Cấu trúc mục tiêu</span>
+          </div>
+          <pre class="dom-code" id="dom-structure-view" aria-label="Cấu trúc HTML của bài tập"></pre>
+        </div>
+
+        <!-- Isolated Shadow DOM Sandbox -->
+        <div class="formation-panel sandbox-panel">
+          <div class="panel-header">
+            <h3>☯️ Trận Pháp Sa Bàn</h3>
+            <div class="sandbox-legend" id="sandbox-legend">
+              <span class="legend-item"><i class="dot dot-target"></i> Mục tiêu cần chọn</span>
+              <span class="legend-item"><i class="dot dot-matched"></i> Đã khóa Thần Thức</span>
+            </div>
+          </div>
+          <div class="sandbox-stage" id="sandbox-stage">
+            <div class="formation-ring" aria-hidden="true"></div>
+            <div id="sandbox-host" class="sandbox-host"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom: Ngọc Giản Code Editor & Feedback -->
+      <section class="editor-panel" aria-label="Ngọc giản nhập CSS">
+        <div class="panel-header">
+          <div class="editor-title-group">
+            <h3>✍️ Ngọc Giản Pháp Quyết</h3>
+            <code class="editor-context-hint" id="editor-context-hint">Nhập CSS Selector</code>
+          </div>
+          <div class="editor-actions">
+            <button type="button" class="btn btn-ghost" id="btn-toggle-hint">🔮 Thiên Cơ (Gợi ý)</button>
+            <button type="button" class="btn btn-ghost" id="btn-reset-code">↺ Khôi Phục</button>
+            <button type="button" class="btn btn-primary" id="btn-run-check">
+              ⚡ Vận Công <kbd>Ctrl+Enter</kbd>
+            </button>
+          </div>
+        </div>
+
+        <div class="editor-body">
+          <div class="code-wrapper" id="code-wrapper">
+            <span class="code-prefix" id="code-prefix" hidden></span>
+            <textarea
+              id="css-editor"
+              class="css-editor"
+              spellcheck="false"
+              autocomplete="off"
+              autocapitalize="off"
+              placeholder="Nhập thần thức hoặc pháp quyết CSS tại đây..."
+              rows="4"
+            ></textarea>
+            <span class="code-suffix" id="code-suffix" hidden></span>
+          </div>
+        </div>
+
+        <div class="feedback-banner" id="feedback-banner" role="status" aria-live="polite">
+          <span class="feedback-icon">🕯️</span>
+          <p class="feedback-text">Hãy vận chuyển linh lực và nhập CSS để bắt đầu tu luyện.</p>
+          <button type="button" class="btn btn-next" id="btn-next-lesson" hidden>
+            Tiếp Tục Đột Phá →
+          </button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal Cảnh Giới (Cultivation Realms) -->
+  <div class="modal-backdrop" id="realm-modal" hidden role="dialog" aria-modal="true" aria-labelledby="realm-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 id="realm-modal-title">🏔️ Bảng Cảnh Giới Tu Tiên</h2>
+          <p class="modal-sub">Tích lũy Linh Lực qua từng bí kíp để phi thăng cảnh giới</p>
+        </div>
+        <button type="button" class="icon-btn" id="close-realm-modal" aria-label="Đóng bảng cảnh giới">✕</button>
+      </div>
+
+      <div class="realm-summary">
+        <div class="summary-stat">
+          <span class="stat-label">Cảnh Giới Hiện Tại</span>
+          <strong class="stat-value" id="modal-current-realm">Luyện Khí</strong>
+        </div>
+        <div class="summary-stat">
+          <span class="stat-label">Tổng Linh Lực</span>
+          <strong class="stat-value" id="modal-total-qi">0</strong>
+        </div>
+        <div class="summary-stat">
+          <span class="stat-label">Bí Kíp Đã Ngộ</span>
+          <strong class="stat-value" id="modal-completed-count">0 / 0</strong>
+        </div>
+      </div>
+
+      <ol class="realm-ladder" id="realm-ladder"></ol>
+    </div>
+  </div>
+
+  <!-- Breakthrough Celebration Toast -->
+  <div class="breakthrough-overlay" id="breakthrough-overlay" hidden>
+    <div class="breakthrough-card">
+      <div class="breakthrough-aura"></div>
+      <span class="breakthrough-tag">✨ THIÊN KIẾP VƯỢT QUA — ĐỘT PHÁ CẢNH GIỚI ✨</span>
+      <div class="breakthrough-icon" id="breakthrough-icon">🌟</div>
+      <h2 id="breakthrough-title">Trúc Cơ Kỳ</h2>
+      <p id="breakthrough-desc">Linh căn hợp nhất, thần thức khai mở!</p>
+      <button type="button" class="btn btn-primary" id="btn-close-breakthrough">Tiếp Tục Tu Hành</button>
+    </div>
+  </div>
+
+  <script defer src="js/lessons.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
