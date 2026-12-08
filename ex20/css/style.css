@@ -1,0 +1,37 @@
+/* =========================================================
+   Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+   ========================================================= */
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --------- Dark mode: nền trang tối, nội dung căn giữa --------- */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #0d1117;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 16px;
+    color: #e6edf3;
+}
+
+.bang-dieu-khien {
+    max-width: 720px;
+    width: 100%;
+    text-align: center;
+}
+
+.bang-dieu-khien h1 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+/* --------- Khung trưng bày ảnh ở giữa --------- */
