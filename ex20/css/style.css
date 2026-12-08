@@ -101,3 +101,74 @@ body {
     border-color: #0d6efd;
 }
 
+/* =========================================================
+   13 HIỆU ỨNG ẢNH
+   ========================================================= */
+
+/* 1. Gray – thang đo xám (mặc định khi tải trang) */
+.eff-gray {
+    filter: grayscale(1);
+}
+
+/* 2. Xray – X-quang: xám + đảo màu + tăng tương phản */
+.eff-xray {
+    filter: grayscale(1) invert(1) contrast(1.4);
+}
+
+/* 3. Invert – đảo màu */
+.eff-invert {
+    filter: invert(1);
+}
+
+/* 4. FlipH – lật ngang */
+.eff-fliph {
+    transform: scaleX(-1);
+}
+
+/* 5. FlipV – lật dọc */
+.eff-flipv {
+    transform: scaleY(-1);
+}
+
+/* 6. Glow – phát sáng viền ấm */
+.eff-glow {
+    filter: brightness(1.2) drop-shadow(0 0 12px #ffd166);
+}
+
+/* 7. Shadow – đổ bóng nhẹ */
+.eff-shadow {
+    filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.8));
+}
+
+/* 8. Bold Shadow – đổ bóng đậm, rộng */
+.eff-bold-shadow {
+    filter: drop-shadow(10px 10px 14px rgba(0, 0, 0, 0.95));
+}
+
+/* 9. DropShadow – bóng đổ sắc nét có màu xanh */
+.eff-dropshadow {
+    filter: drop-shadow(8px 8px 4px rgba(13, 110, 253, 0.7));
+}
+
+/* 10. Blur – làm mờ */
+.eff-blur {
+    filter: blur(4px);
+}
+
+/* 11. Wave – sóng nước bằng SVG filter feTurbulence + feDisplacementMap */
+.eff-wave {
+    filter: url(#song);
+}
+
+/* 12. Mask – mặt nạ gradient tạo nét ẩn hiện ở viền ảnh */
+.eff-mask {
+    -webkit-mask-image: radial-gradient(circle at center, #000 55%, transparent 100%);
+    mask-image: radial-gradient(circle at center, #000 55%, transparent 100%);
+    filter: contrast(1.5) saturate(1.4);
+}
+
+/* 13. Alpha – trong suốt */
+.eff-alpha {
+    filter: opacity(0.45);
+}
+
