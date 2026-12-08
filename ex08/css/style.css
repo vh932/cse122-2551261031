@@ -1,0 +1,122 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFFFF;
+  color: #333333;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  border-bottom: 1px solid #D0D7DE;
+  padding: 14px 20px;
+}
+
+header h1 {
+  color: #1668C1;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.bo-cuc {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  min-height: 100vh;
+}
+
+nav {
+  background-color: #F0F6FC;
+  border-right: 1px solid #D8E2EC;
+  padding: 16px 20px;
+}
+
+.nhan-menu {
+  font-size: 11px;
+  font-weight: 700;
+  color: #666666;
+  margin: 0 0 12px 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav a {
+  display: block;
+  padding: 6px 0;
+  font-size: 14px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #0B4A8F;
+  text-decoration: underline;
+}
+
+main {
+  padding: 16px 24px 40px 24px;
+}
+
+main section {
+  margin-bottom: 24px;
+}
+
+main section h2 {
+  background-color: #1668C1;
+  color: #FFFFFF;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 14px 0;
+}
+
+.bai-viet {
+  display: grid;
+  grid-template-columns: 1fr 140px;
+  gap: 20px;
+  align-items: start;
+  padding: 12px 0;
+  border-bottom: 1px solid #EAECEF;
+}
+
+.bai-viet h3 {
+  color: #1668C1;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0 0 6px 0;
+}
+
+.bai-viet p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: #333333;
+  margin: 0;
+}
+
+.bai-viet img {
+  width: 140px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.ve-dau-trang {
+  display: block;
+  text-align: right;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #1668C1;
+  text-decoration: none;
+}
+
+.ve-dau-trang:hover {
+  text-decoration: underline;
+}

@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #F2F2F2;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: #FFFFFF;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+  background-color: #C8102E;
+  color: #FFFFFF;
+  padding: 14px;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.dai-phu {
+  background-color: #FBE3E8;
+  color: #C8102E;
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  grid-template-areas:
+    "trong vach phai"
+    "trai trong-2 trong-3";
+  padding: 20px;
+}
+
+.cot-phai {
+  grid-area: phai;
+  padding: 0 0 0 20px;
+}
+
+.vach-ngan {
+  grid-area: vach;
+  background-color: #E0E0E0;
+  width: 1px;
+  height: 100%;
+}
+
+.cot-trai {
+  grid-area: trai;
+  padding: 20px 20px 0 0;
+}
+
+.anh-sp {
+  float: right;
+  width: 155px;
+  height: auto;
+  margin: 0 0 10px 14px;
+}
+
+.tieu-de-muc {
+  color: #C8102E;
+  font-weight: 700;
+  font-size: 15px;
+  margin: 0 0 8px 0;
+}
+
+.tieu-de-muc::before {
+  content: "□ ";
+  color: #C8102E;
+}
+
+.noi-dung ul {
+  margin: 0 0 16px 0;
+  padding-left: 18px;
+  line-height: 1.5;
+  font-size: 14px;
+  color: #222222;
+}
