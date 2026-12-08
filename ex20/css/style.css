@@ -172,3 +172,25 @@ body {
     filter: opacity(0.45);
 }
 
+@media (max-width: 480px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .bang-dieu-khien h1 {
+        font-size: 21px;
+    }
+
+    .khung-anh {
+        padding: 16px 12px;
+    }
+
+    .chu-nghe-thuat {
+        font-size: 20px;
+    }
+
+    .thanh-nut button {
+        font-size: 13px;
+        padding: 7px 10px;
+    }
+}
