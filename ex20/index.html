@@ -43,5 +43,27 @@
             <button data-eff="eff-alpha">Alpha</button>
         </div>
     </main>
+
+    <script>
+        const anh = document.getElementById('anh');
+        const cacNut = document.querySelectorAll('.thanh-nut button');
+        const tenHieuUng = [
+            'eff-gray', 'eff-xray', 'eff-invert', 'eff-fliph', 'eff-flipv',
+            'eff-glow', 'eff-shadow', 'eff-bold-shadow', 'eff-dropshadow',
+            'eff-blur', 'eff-wave', 'eff-mask', 'eff-alpha'
+        ];
+
+        cacNut.forEach(function (nut) {
+            nut.addEventListener('click', function () {
+                // Chuyển trạng thái active sang nút vừa bấm
+                cacNut.forEach(function (n) { n.classList.remove('active'); });
+                nut.classList.add('active');
+
+                // Xóa hiệu ứng cũ, gán hiệu ứng mới lên ảnh
+                anh.classList.remove(...tenHieuUng);
+                anh.classList.add(nut.dataset.eff);
+            });
+        });
+    </script>
 </body>
 </html>
