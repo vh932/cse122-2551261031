@@ -35,3 +35,38 @@ body {
 }
 
 /* --------- Khung trưng bày ảnh ở giữa --------- */
+.khung-anh {
+    background: #1c2226;
+    border-radius: 12px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+.khung-anh img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    /* Chuyển đổi mượt mà giữa các hiệu ứng */
+    transition: filter 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+/* --------- Dòng chữ nghệ thuật "Special For You" --------- */
+.chu-nghe-thuat {
+    font-style: italic;           /* in nghiêng */
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    /* Vàng ánh kim chuyển sắc bằng gradient + background-clip */
+    background: linear-gradient(90deg, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* --------- Thanh điều khiển 13 nút --------- */
