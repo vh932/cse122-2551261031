@@ -1,0 +1,57 @@
+/* =========================================================
+   Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+   (thay thế thẻ <frameset> lỗi thời bằng CSS Grid hiện đại)
+   ========================================================= */
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background: #f4f4f4;
+}
+
+/* --------- Bố cục tổng thể: CSS Grid 4 vùng --------- */
+.container {
+    display: grid;
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   qc";
+    grid-template-columns: 200px 1fr 180px; /* menu – nội dung – quảng cáo */
+    grid-template-rows: auto 1fr;
+    min-height: 100vh;
+}
+
+/* --------- Vùng Banner trên cùng --------- */
+.banner {
+    grid-area: banner;
+    background-color: #C62828;
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 20px;
+}
+
+.banner img {
+    height: 64px;
+    width: auto;
+    border-radius: 6px;
+    background: #ffffff;
+    display: block;
+}
+
+.banner h1 {
+    color: #ffffff;
+    font-size: 26px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* --------- Vùng Menu dọc bên trái --------- */
