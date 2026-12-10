@@ -83,3 +83,48 @@ body {
 }
 
 /* --------- Vùng Nội dung chính ở giữa --------- */
+.main {
+    grid-area: main;
+    background: #ffffff;
+    padding: 20px 28px;
+}
+
+.main h2 {
+    color: #B71C1C;
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+/* Thanh chủ đề phụ – dải nền vàng nhạt */
+.chu-de-phu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    background: #FFE082;
+    border-radius: 6px;
+    padding: 10px 16px;
+    margin-bottom: 18px;
+    font-weight: 600;
+    color: #5d4300;
+}
+
+/* Khung bài tập – viền xám mảnh */
+.khung-bai-tap {
+    border: 1px solid #E0E0E0;
+    border-radius: 6px;
+    padding: 20px;
+    background: #fafafa;
+}
+
+.khung-bai-tap .gioi-thieu {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.khung-bai-tap .noi-dung-mau {
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* --------- Vùng Quảng cáo bên phải --------- */
