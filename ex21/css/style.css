@@ -55,3 +55,31 @@ body {
 }
 
 /* --------- Vùng Menu dọc bên trái --------- */
+.menu {
+    grid-area: menu;
+    background: linear-gradient(to bottom, #C62828, #8E0000);
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* kẻ phân cách mờ */
+}
+
+.menu a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 16px;
+    font-size: 15px;
+    transition: background 0.3s ease, padding-left 0.3s ease;
+}
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 0.18);
+    padding-left: 22px; /* trượt nhẹ khi hover */
+}
+
+/* --------- Vùng Nội dung chính ở giữa --------- */
