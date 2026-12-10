@@ -174,3 +174,50 @@ body {
 }
 
 /* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        max-width: 100%;
+        gap: 10px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        padding: 12px;
+    }
+
+    .banner h1 {
+        font-size: 17px;
+    }
+
+    .menu a {
+        display: block;
+        width: 100%;
+        padding: 9px 12px;
+        font-size: 14px;
+    }
+
+    .main {
+        padding: 12px;
+    }
+
+    .khung-bai-tap {
+        padding: 10px;
+    }
+
+    .qc {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    .qc img {
+        width: 100%;
+        max-width: 100%;
+    }
+}
