@@ -128,3 +128,19 @@ body {
 }
 
 /* --------- Vùng Quảng cáo bên phải --------- */
+.qc {
+    grid-area: qc;
+    background: #ffffff;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.qc img {
+    width: 100%;
+    display: block;
+    border-radius: 4px;
+}
+
+/* --------- Responsive: gộp 4 vùng về 1 cột trên mobile --------- */
