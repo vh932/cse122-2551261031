@@ -144,3 +144,33 @@ body {
 }
 
 /* --------- Responsive: gộp 4 vùng về 1 cột trên mobile --------- */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner h1 {
+        font-size: 20px;
+    }
+
+    /* Menu thành dải ngang gọn, không tràn ngang */
+    .menu a {
+        padding: 10px 14px;
+    }
+
+    .main {
+        padding: 16px;
+    }
+
+    /* Ảnh quảng cáo hiển thị ngang đôi cho gọn */
+    .qc {
+        flex-direction: row;
+    }
+}
+
+/* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
