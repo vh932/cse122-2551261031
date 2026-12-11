@@ -48,3 +48,45 @@ body {
 }
 
 /* --------- Thanh đầu trang --------- */
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.thanh-dau h1 {
+    font-size: 26px;
+}
+
+/* --------- Nút gạt hình viên thuốc 64 x 32 --------- */
+.cong-gat {
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid var(--vien);
+    background: var(--the);
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Chấm tròn trắng trượt trái/phải */
+.cham-tron {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
+}
+
+/* Chế độ Tối: trượt chấm tròn sang phải */
+body.toi .cham-tron {
+    transform: translateX(32px);
+}
+
+/* --------- 3 thẻ nội dung --------- */
