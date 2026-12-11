@@ -30,3 +30,21 @@ body.toi {
 }
 
 /* --------- Nền trang & chuyển màu mượt --------- */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--nen);
+    color: var(--chu);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.bao-che {
+    max-width: 640px;
+    width: 100%;
+}
+
+/* --------- Thanh đầu trang --------- */
