@@ -1,0 +1,32 @@
+/* =========================================================
+   Bài 22: Chuyển đổi giao diện Sáng / Tối
+   với CSS Variables & JavaScript
+   ========================================================= */
+
+/* --------- Hệ thống biến màu --------- */
+/* Chế độ Sáng (mặc định) */
+:root {
+    --nen: #ffffff;
+    --the: #f1f5f9;
+    --chu: #0f172a;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+}
+
+/* Chế độ Tối – ghi đè biến khi <body> mang class .toi */
+body.toi {
+    --nen: #0f172a;
+    --the: #1e293b;
+    --chu: #e2e8f0;
+    --vien: #334155;
+    --nhan: #60a5fa;
+}
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --------- Nền trang & chuyển màu mượt --------- */
