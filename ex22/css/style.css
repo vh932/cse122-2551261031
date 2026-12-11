@@ -121,3 +121,21 @@ body.toi .cham-tron {
     transition: color 0.3s ease;
 }
 
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .thanh-dau {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 21px;
+    }
+
+    .the {
+        padding: 14px 12px;
+    }
+}
