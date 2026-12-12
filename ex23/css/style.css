@@ -33,3 +33,19 @@ body {
 }
 
 /* --------- Lưới thư viện ảnh 3 cột --------- */
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột đều nhau */
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto; /* căn giữa màn hình */
+}
+
+/* --------- Mỗi ô ảnh --------- */
+.o-anh {
+    position: relative;   /* mốc định vị cho lớp phủ */
+    overflow: hidden;     /* cắt phần ảnh tràn khung khi phóng to */
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12); /* bóng mềm */
+}
+
