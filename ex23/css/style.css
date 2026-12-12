@@ -1,0 +1,35 @@
+/* =========================================================
+   Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+   ========================================================= */
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #eef2f7;
+    padding: 36px 20px;
+}
+
+/* --------- Tiêu đề trang (canh giữa) --------- */
+.tieu-de-trang {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.tieu-de-trang h1 {
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+
+.tieu-de-trang p {
+    font-size: 15px;
+    color: #64748b; /* xám dịu */
+}
+
+/* --------- Lưới thư viện ảnh 3 cột --------- */
