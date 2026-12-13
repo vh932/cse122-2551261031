@@ -75,3 +75,16 @@ body {
 }
 
 /* --------- Responsive: 2 cột tablet, 1 cột mobile --------- */
+@media (max-width: 900px) {
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .luoi-anh {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
