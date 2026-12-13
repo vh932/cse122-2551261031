@@ -88,3 +88,28 @@ body {
 }
 
 /* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
+@media (max-width: 480px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .tieu-de-trang h1 {
+        font-size: 21px;
+    }
+
+    .luoi-anh {
+        width: 100%;
+        max-width: 100%;
+        gap: 12px;
+        grid-template-columns: 1fr;
+    }
+
+    .o-anh img {
+        height: 190px;
+    }
+
+    .lop-phu {
+        font-size: 14px;
+        padding: 20px 12px 10px;
+    }
+}
