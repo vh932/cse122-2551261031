@@ -35,3 +35,24 @@ body {
 }
 
 /* --------- Lưới 3 cột --------- */
+.luoi-plan {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cột đều nhau */
+    gap: 24px;
+    max-width: 1050px;
+    margin: 0 auto; /* căn giữa màn hình */
+    align-items: stretch; /* 3 thẻ cao bằng nhau */
+}
+
+/* --------- Thẻ gói dịch vụ --------- */
+.plan {
+    display: flex;
+    flex-direction: column; /* dựng dọc: nội dung trên, nút đáy */
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 26px 24px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
