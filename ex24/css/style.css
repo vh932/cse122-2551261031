@@ -1,0 +1,37 @@
+/* =========================================================
+   Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
+   Chỉ dùng CSS thuần – không thư viện ngoài
+   ========================================================= */
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+    min-height: 100vh;
+    padding: 48px 20px;
+    color: #0f172a;
+}
+
+/* --------- Tiêu đề trang (canh giữa) --------- */
+.tieu-de-trang {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.tieu-de-trang h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.tieu-de-trang p {
+    font-size: 15px;
+    color: #64748b; /* xám dịu */
+}
+
+/* --------- Lưới 3 cột --------- */
