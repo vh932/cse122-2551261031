@@ -141,3 +141,15 @@ body {
 }
 
 /* --------- Gói phổ biến nhất (nổi bật) --------- */
+.plan.hot {
+    border: 2px solid #4f46e5;
+    transform: translateY(-10px); /* nhấc cao hơn 2 gói còn lại */
+    box-shadow: 0 12px 28px rgba(79, 70, 229, 0.22);
+}
+
+.badge-hot {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+/* --------- Responsive: 1 cột trên màn hẹp --------- */
