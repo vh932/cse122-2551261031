@@ -164,3 +164,31 @@ body {
 }
 
 /* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .tieu-de-trang h1 {
+        font-size: 23px;
+    }
+
+    .luoi-plan {
+        width: 100%;
+        max-width: 100%;
+        gap: 16px;
+        grid-template-columns: 1fr;
+    }
+
+    .plan {
+        padding: 18px 14px;
+    }
+
+    .gia {
+        font-size: 22px;
+    }
+
+    .nut {
+        width: 100%;
+    }
+}
