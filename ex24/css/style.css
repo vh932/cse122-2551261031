@@ -62,3 +62,51 @@ body {
 }
 
 /* Nhãn gói trên cùng */
+.badge {
+    align-self: flex-start;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #475569;
+    background: #f1f5f9;
+    border-radius: 999px;
+    padding: 4px 12px;
+    margin-bottom: 14px;
+}
+
+.plan h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.gia {
+    font-size: 26px;
+    font-weight: 800;
+    color: #4f46e5;
+    margin-bottom: 18px;
+}
+
+/* --------- Danh sách quyền lợi --------- */
+.quyen-loi {
+    list-style: none;
+    flex: 1; /* chiếm phần trống để nút luôn thẳng hàng đáy */
+    margin-bottom: 20px;
+}
+
+.quyen-loi li {
+    font-size: 15px;
+    color: #334155;
+    padding: 8px 0 8px 24px;
+    border-bottom: 1px dashed #e2e8f0;
+    position: relative;
+}
+
+.quyen-loi li::before {
+    content: "✓"; /* dấu tích cho mỗi quyền lợi */
+    position: absolute;
+    left: 2px;
+    color: #16a34a;
+    font-weight: 700;
+}
+
+/* --------- Nút bấm --------- */
