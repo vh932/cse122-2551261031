@@ -1,0 +1,10 @@
+/* CSE.TLU Travel - Custom styles for ex25 */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
