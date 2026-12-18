@@ -6,3 +6,10 @@
   max-width: 720px;
 }
 
+@media (max-width: 480px) {
+  .club-card {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+  }
+}
