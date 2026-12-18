@@ -1,0 +1,8 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.club-card {
+  max-width: 720px;
+}
+
