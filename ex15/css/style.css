@@ -92,3 +92,28 @@ body {
 .nut-khong {
   grid-column: span 2;
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .may-tinh {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+  }
+
+  .ket-qua {
+    font-size: 28px;
+  }
+
+  .ban-phim {
+    gap: 8px;
+  }
+
+  .ban-phim button {
+    height: 48px;
+    font-size: 18px;
+  }
+}
