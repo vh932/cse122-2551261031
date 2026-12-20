@@ -11,7 +11,7 @@ Các kỹ thuật HTML/CSS/JS đã áp dụng:
   - Khung trang trắng rộng tối đa `1040px`, viền và đổ bóng nhẹ; header nền xanh `#2E7D32`, chữ vàng `#FFEB3B`.
   - **CSS Grid** `repeat(3, 1fr)` với `gap: 22px`; thẻ `.the` bo góc, ảnh cao `150px` + `object-fit: cover`.
   - Hiệu ứng `:hover` nâng thẻ `translateY(-2px)` kèm bóng đổ với `transition`.
-  - **Responsive:** dưới `768px` còn 2 cột, dưới `520px` còn 1 cột.
+  - **Responsive 3 mốc:** dưới `768px` còn 2 cột, dưới `520px` còn 1 cột, dưới `480px` khung `width: 100%` kèm giảm padding trang, cỡ chữ tiêu đề và khối nội dung thẻ.
 - **JavaScript:**
   - Mảng đối tượng `kyQuanVietNam` gồm `ten`, `anh`, `moTa` cho 6 kỳ quan.
   - `hienThiKyQuan()` dùng `Array.map()` tạo chuỗi `<article class="the">` kèm số thứ tự và gán vào `innerHTML`; chạy khi `DOMContentLoaded`.
