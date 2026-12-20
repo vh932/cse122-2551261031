@@ -31,3 +31,41 @@ body {
 }
 
 /* --------- Cột trái: ảnh địa danh --------- */
+.anh-dia-danh img {
+    width: 100%;              /* chiếm toàn bộ chiều rộng cột */
+    display: block;
+    object-fit: cover;        /* phủ kín khung, không méo ảnh */
+    border-radius: 8px;       /* bo góc */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* bóng đổ */
+}
+
+/* --------- Cột phải: tiêu đề bóng đổ kép --------- */
+.noi-dung h1 {
+    color: #C9A227;           /* vàng đồng */
+    font-size: 28px;
+    margin-bottom: 16px;
+    /* Bóng đổ kép tạo chiều sâu nổi khối */
+    text-shadow:
+        2px 2px 0 rgba(160, 100, 0, 0.45),
+        4px 4px 8px rgba(0, 0, 0, 0.35);
+}
+
+/* --------- Khung nội dung viền nét đứt --------- */
+.khung-noi-dung {
+    border: 2px dashed #E07B00; /* viền nét đứt màu cam */
+    border-radius: 8px;
+    padding: 16px 20px;         /* khoảng đệm thoáng mắt */
+    background: rgba(255, 255, 255, 0.55);
+    line-height: 1.7;
+}
+
+.khung-noi-dung p + p {
+    margin-top: 12px; /* giãn cách giữa 2 đoạn văn */
+}
+
+/* --------- Nổi bật từ khóa địa danh --------- */
+.tu-khoa {
+    font-weight: bold;
+    color: #E07B00; /* tông cam hài hòa với vàng đồng của trang */
+}
+
