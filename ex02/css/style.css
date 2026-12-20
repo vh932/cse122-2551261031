@@ -44,3 +44,33 @@ p {
         margin: 0 auto 16px auto;
     }
 }
+
+@media (max-width: 480px) {
+    body {
+        margin: 10px;
+    }
+
+    .banner {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px 14px;
+    }
+
+    h1 {
+        font-size: 20px;
+        margin-bottom: 14px;
+    }
+
+    .anh-noi {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 0 14px 0;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
