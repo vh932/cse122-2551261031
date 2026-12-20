@@ -35,7 +35,7 @@ ex18/
 | Thông tin | Nội dung |
 | --- | --- |
 | Họ và tên | Nguyễn Việt Hoàng |
-| Mã sinh viên | [Điền MSV của bạn] |
+| Mã sinh viên | 2551261031 |
 | Lớp | 67TTNT1 - Ngành Trí tuệ Nhân tạo và Khoa học Dữ liệu |
 | Trường | Trường Đại học Thủy lợi (TLU) |
 
