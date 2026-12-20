@@ -80,3 +80,24 @@ tbody tr:nth-child(even) {
 tbody tr:last-child td {
     border-bottom: none;
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 16px 12px 32px;
+    }
+
+    h1 {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .anh img {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+}
