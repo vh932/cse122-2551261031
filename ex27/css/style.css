@@ -1,0 +1,9 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+
