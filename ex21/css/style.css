@@ -171,6 +171,10 @@ body {
     .qc {
         flex-direction: row;
     }
+
+    .qc img {
+        width: calc(50% - 6px);
+    }
 }
 
 /* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
