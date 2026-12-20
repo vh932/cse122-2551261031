@@ -93,3 +93,51 @@ aside li {
   break-inside: avoid;
 }
 
+@media (max-width: 600px) {
+  .container {
+    padding: 16px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .cot-anh {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
+/* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
+@media (max-width: 480px) {
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 12px auto;
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h1 span {
+    font-size: 14px;
+  }
+
+  .cot-bai {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .cot-anh,
+  .cot-bai img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  aside {
+    padding: 14px;
+  }
+}
