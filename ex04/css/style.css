@@ -1,3 +1,7 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     color: #212121;
@@ -57,4 +61,21 @@ p::first-letter {
     float: left;
     line-height: 0.85;
     padding: 0.1rem 0.35rem 0 0;
+}
+
+@media (max-width: 480px) {
+    .post-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .banner-image {
+        height: 200px;
+    }
 }
