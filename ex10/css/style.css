@@ -168,3 +168,46 @@ button[type="reset"]:hover {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Responsive: màn hình rất nhỏ dưới 480px ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .the-form {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .the-form header {
+    padding: 14px 16px;
+  }
+
+  .the-form header h2 {
+    font-size: 19px;
+  }
+
+  form {
+    padding: 16px 14px;
+  }
+
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .truong,
+  input,
+  select,
+  textarea,
+  button {
+    width: 100%;
+  }
+
+  .nhom-nut {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
