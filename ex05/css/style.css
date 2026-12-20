@@ -65,3 +65,25 @@ body {
     text-align: center;
     margin: 12px 0 0;
 }
+
+@media (max-width: 480px) {
+    .page-wrapper {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px auto;
+        padding: 0 12px;
+    }
+
+    .page-title {
+        font-size: 22px;
+    }
+
+    .two-col-layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .col-image img {
+        margin: 0 auto;
+    }
+}
