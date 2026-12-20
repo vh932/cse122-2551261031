@@ -110,3 +110,35 @@ body {
 #nut-in:hover {
   background: #0d47a1;
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px;
+  }
+
+  .khung-bai {
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+  }
+
+  .to-lich .ngay {
+    font-size: 42px;
+  }
+
+  #form-lich {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .nhom-nhap {
+    width: 100%;
+    align-items: stretch;
+  }
+
+  .nhom-nhap input,
+  #nut-in {
+    width: 100%;
+  }
+}
