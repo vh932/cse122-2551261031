@@ -69,3 +69,33 @@ body {
     color: #E07B00; /* tông cam hài hòa với vàng đồng của trang */
 }
 
+/* --------- Responsive: xếp chồng 1 cột trên màn hẹp --------- */
+@media (max-width: 640px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --------- Responsive: màn hình rất nhỏ dưới 480px --------- */
+@media (max-width: 480px) {
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding: 12px;
+        gap: 14px;
+        grid-template-columns: 1fr;
+    }
+
+    .anh-dia-danh img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .noi-dung h1 {
+        font-size: 22px;
+    }
+
+    .khung-noi-dung {
+        padding: 14px;
+    }
+}
