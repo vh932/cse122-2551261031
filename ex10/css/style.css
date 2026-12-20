@@ -91,3 +91,80 @@ textarea {
   border-radius: 8px;
 }
 
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ===== Hàng hộp kiểm ===== */
+.truong-kiem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.truong-kiem input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+  margin: 0;
+}
+
+.truong-kiem label {
+  margin-bottom: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #334155;
+}
+
+/* ===== Nhóm nút thao tác ===== */
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button[type="submit"] {
+  background-color: #0f766e;
+  color: #FFFFFF;
+}
+
+button[type="submit"]:hover {
+  background-color: #115e59;
+}
+
+button[type="reset"] {
+  background-color: #e2e8f0;
+  color: #1e293b;
+}
+
+button[type="reset"]:hover {
+  background-color: #cbd5e1;
+}
+
+/* ===== Responsive: dưới 576px chuyển về 1 cột ===== */
+@media (max-width: 576px) {
+  .dong-2-cot {
+    grid-template-columns: 1fr;
+  }
+}
