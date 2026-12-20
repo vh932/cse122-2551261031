@@ -11,7 +11,7 @@ Các kỹ thuật HTML/CSS đã áp dụng:
   - Nền chuyển sắc vàng kim `linear-gradient(160deg, #C9A227, #A8861B)`, chữ trắng, đổ bóng `box-shadow`.
   - Ảnh minh họa **nổi bên phải** văn bản bằng `float: right` (rộng `260px`, viền trắng bo góc).
   - Tiêu đề căn giữa kèm `text-shadow`; đoạn văn `text-align: justify`, `line-height: 1.65`.
-  - **Responsive `@media (max-width: 600px)`:** ảnh bỏ `float`, chuyển sang khối căn giữa, giảm padding banner.
+  - **Responsive 2 mốc:** `@media (max-width: 600px)` ảnh bỏ `float`, chuyển sang khối căn giữa, giảm padding banner; `@media (max-width: 480px)` banner chiếm `width: 100%`, giảm cỡ chữ `h1` và margin trang.
 
 ## 2. Cấu trúc thư mục
 
