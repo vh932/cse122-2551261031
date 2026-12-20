@@ -1,0 +1,33 @@
+/* =========================================================
+   Bài 19: Mũi Né – Huyền bí và quyến rũ
+   ========================================================= */
+
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fdf6e3 0%, #f5e6c8 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    color: #3b2f1e;
+}
+
+/* --------- Bố cục 2 cột bằng CSS Grid (ảnh trái – chữ phải) --------- */
+.container {
+    display: grid;
+    grid-template-columns: 300px 1fr; /* cột ảnh cố định 300px, cột chữ chiếm phần còn lại */
+    gap: 30px;                        /* khoảng cách giữa 2 cột */
+    align-items: start;
+    max-width: 900px;                 /* giới hạn độ rộng */
+    margin: 0 auto;                   /* căn giữa màn hình */
+}
+
+/* --------- Cột trái: ảnh địa danh --------- */
