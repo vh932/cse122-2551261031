@@ -102,3 +102,6 @@ body {
   transition: background-color 0.15s;
 }
 
+.the-dk button[type="submit"]:hover {
+  background-color: #9a3412;
+}
