@@ -46,6 +46,8 @@ ex10/
 
 ## 5. Ảnh chụp màn hình
 
-![Giao diện bài tập](./preview.png)
+![Giao diện bài tập trên desktop](./screenshots/preview.png)
 
-> Ghi chú: lưu ảnh chụp màn hình giao diện của bài tại thư mục gốc `ex10/preview.png` để hiển thị đúng ảnh minh họa ở trên.
+![Giao diện bài tập trên màn hình 390px](./screenshots/preview-mobile.png)
+
+> Ảnh chụp bằng Chrome ở hai độ rộng 1280px (desktop) và 390px (mobile); file gốc nằm trong `ex10/screenshots/`.
