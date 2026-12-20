@@ -1,0 +1,55 @@
+/* ===== Reset & Tổng thể ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 36px 20px;
+  background-color: #0f172a;
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* ===== Khung thư viện ===== */
+.thu-vien {
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ===== Đầu trang ===== */
+.thu-vien header {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.thu-vien header h1 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.thu-vien header p {
+  margin: 0;
+  font-size: 15px;
+  color: #94a3b8;
+}
+
+/* ===== Lưới 6 ảnh: 3 cột x 2 hàng ===== */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* ===== Khung từng ảnh ===== */
+figure {
+  margin: 0;
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
