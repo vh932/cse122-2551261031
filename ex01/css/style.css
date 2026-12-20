@@ -35,3 +35,15 @@ p {
     line-height: 1.7;
     margin: 14px 0;
 }
+.kho-xanh {
+    color: var(--mau-xanh);
+}
+.kho-do {
+    color: var(--mau-do);
+}
+hr {
+    width: 55%;
+    border: none;
+    border-top: 1px solid var(--mau-xanh);
+    margin: 16px auto;
+}
