@@ -1,0 +1,59 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 16px;
+  margin: 0;
+  background-color: #f5f3ff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ung-dung {
+  width: 600px;
+  max-width: 100%;
+  background: #FFFFFF;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* Phần đầu */
+.ung-dung header {
+  background: #6d28d9;
+  color: #FFFFFF;
+  padding: 18px 24px;
+}
+
+.ung-dung header h1 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+}
+
+.ung-dung header p {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Thanh nhập liệu */
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
