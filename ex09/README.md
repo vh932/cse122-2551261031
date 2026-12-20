@@ -13,7 +13,7 @@ Các kỹ thuật HTML/CSS đã áp dụng:
   - Avatar hình tròn `border-radius: 50%` căn giữa bằng Flexbox.
   - Danh sách kỹ năng dạng **chip**: `flex-wrap: wrap`, `border-radius: 999px`, nền `#e8f1fb`.
   - Tiêu đề mục `h3` màu `#1565C0` có `border-bottom`; link có trạng thái `:hover`.
-  - **Responsive `@media (max-width: 680px)`:** chuyển về 1 cột.
+  - **Responsive 2 mốc:** `@media (max-width: 680px)` chuyển về 1 cột; `@media (max-width: 480px)` thẻ CV `width: 100%`, thu nhỏ padding, avatar 96px, khối liên hệ xếp dọc `flex-direction: column`.
 
 ## 2. Cấu trúc thư mục
 
