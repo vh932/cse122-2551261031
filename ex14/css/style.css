@@ -99,3 +99,36 @@ header h1 {
     grid-template-columns: 1fr;
   }
 }
+
+@media (max-width: 480px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .khung-trang {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  header {
+    padding: 12px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  .luoi-ky-quan {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 12px;
+  }
+
+  .the .noi-dung {
+    padding: 12px;
+  }
+
+  .the .noi-dung h2 {
+    font-size: 17px;
+  }
+}
