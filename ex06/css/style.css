@@ -60,3 +60,23 @@ tbody td {
     border-bottom: 1px solid #E0D6C2;
 }
 
+tbody td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+tbody td:last-child {
+    text-align: left;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FDF8EF;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
