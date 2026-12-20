@@ -12,7 +12,7 @@ Các kỹ thuật HTML/CSS đã áp dụng:
   - **Grid 2 cột** `.dong-2-cot { grid-template-columns: 1fr 1fr; gap: 16px; }` cho hai hàng nhập liệu đầu.
   - Trạng thái `:focus` đổi viền màu teal `#0f766e` kèm `box-shadow` quầng sáng.
   - `accent-color` cho checkbox; nút có `transition` và `:hover` đổi màu nền.
-  - **Responsive `@media (max-width: 576px)`:** các hàng 2 cột gộp về 1 cột.
+  - **Responsive 2 mốc:** `@media (max-width: 576px)` các hàng 2 cột gộp về 1 cột; `@media (max-width: 480px)` form `width: 100%`, `input/select/textarea/button` chiếm toàn bộ chiều rộng, nhóm nút xếp dọc.
 
 ## 2. Cấu trúc thư mục
 
