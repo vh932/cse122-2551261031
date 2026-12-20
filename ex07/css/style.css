@@ -1,0 +1,121 @@
+:root {
+  --primary-color: #C8102E;
+  --bg-light: #FBE3E8;
+  --bg-page: #F2F2F2;
+  --bg-white: #FFFFFF;
+  --text-color: #222222;
+  --divider-color: #E0E0E0;
+  --shadow-color: rgba(0, 0, 0, 0.15);
+  --font-main: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: var(--bg-page);
+  font-family: var(--font-main);
+  color: var(--text-color);
+}
+
+.khung-km {
+  width: 860px;
+  max-width: 100%;
+  margin: 0 auto;
+  background-color: var(--bg-white);
+  box-shadow: 0 12px 30px var(--shadow-color);
+}
+
+.khung-km header {
+  background-color: var(--primary-color);
+  color: var(--bg-white);
+  padding: 14px;
+  text-align: center;
+}
+
+.khung-km header h1 {
+  margin: 0;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.dai-phu {
+  margin: 0;
+  background-color: var(--bg-light);
+  color: var(--primary-color);
+  font-weight: 700;
+  padding: 7px;
+  text-align: center;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.noi-dung {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  grid-template-areas: 'trai vach phai';
+  padding: 20px;
+}
+
+.cot-trai {
+  grid-area: trai;
+  padding: 0 20px 0 0;
+}
+
+.cot-phai {
+  grid-area: phai;
+  padding: 0 0 0 20px;
+}
+
+.vach-ngan {
+  grid-area: vach;
+  align-self: stretch;
+  width: 1px;
+  min-height: 100%;
+  background-color: var(--divider-color);
+}
+
+.anh-sp {
+  float: right;
+  width: 155px;
+  height: auto;
+  margin: 0 0 10px 14px;
+}
+
+.danh-sach-muc {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: square;
+}
+
+.danh-sach-muc > li {
+  margin-bottom: 16px;
+}
+
+.danh-sach-muc > li:last-child {
+  margin-bottom: 0;
+}
+
+.danh-sach-muc > li::marker {
+  color: var(--primary-color);
+}
+
+.danh-sach-con {
+  margin: 0;
+  padding-left: 18px;
+  list-style-type: disc;
+  line-height: 1.5;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.tieu-de-muc {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 15px;
+  margin: 0 0 8px 0;
+}
+
