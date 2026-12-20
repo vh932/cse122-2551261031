@@ -35,3 +35,33 @@ body {
     display: block;
 }
 
+.section-badge {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.list-square {
+    list-style-type: square;
+    line-height: 1.9;
+    margin: 0 0 18px;
+    padding-left: 28px;
+}
+
+.list-circle {
+    list-style-type: circle;
+    line-height: 1.9;
+    margin: 0 0 18px;
+    padding-left: 28px;
+}
+
+.copyright {
+    color: #0000EE;
+    text-decoration: underline;
+    text-align: center;
+    margin: 12px 0 0;
+}
