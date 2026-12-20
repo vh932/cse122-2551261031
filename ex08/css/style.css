@@ -1,3 +1,7 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -119,4 +123,38 @@ main section h2 {
 
 .ve-dau-trang:hover {
   text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 12px;
+  }
+
+  header h1 {
+    font-size: 20px;
+  }
+
+  .bo-cuc {
+    grid-template-columns: 1fr;
+  }
+
+  nav {
+    border-right: none;
+    border-bottom: 1px solid #D8E2EC;
+    padding: 12px;
+  }
+
+  main {
+    padding: 12px;
+  }
+
+  .bai-viet {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .bai-viet img {
+    width: 100%;
+    max-width: 100%;
+  }
 }
