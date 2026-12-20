@@ -154,3 +154,36 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Responsive: màn hình rất nhỏ dưới 480px ===== */
+@media (max-width: 480px) {
+  body {
+    padding: 12px 8px;
+  }
+
+  .the-cv {
+    width: 100%;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai,
+  .cot-phai {
+    padding: 20px 16px;
+  }
+
+  .avatar {
+    width: 96px;
+    height: 96px;
+  }
+
+  .ten {
+    font-size: 22px;
+  }
+
+  .lien-he {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
