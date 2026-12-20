@@ -11,7 +11,7 @@ Các kỹ thuật HTML/CSS đã áp dụng:
   - **CSS Variables (`:root`)** quản lý bảng màu: đỏ chủ đạo `#C8102E`, hồng nhạt `#FBE3E8`, nền trang `#F2F2F2`.
   - **CSS Grid với `grid-template-areas`**: 3 cột `1fr 1px 1fr` gồm cột trái, vạch ngăn dọc và cột phải; vạch ngăn kéo dài toàn chiều cao.
   - Ảnh sản phẩm `float: right`; danh sách đánh dấu vuông/disc với `::marker` màu đỏ.
-  - **Responsive `@media (max-width: 768px)`:** gộp về 1 cột, vạch ngăn chuyển thành đường kẻ ngang.
+  - **Responsive 2 mốc:** `@media (max-width: 768px)` gộp về 1 cột, vạch ngăn chuyển thành đường kẻ ngang; `@media (max-width: 480px)` khung chiếm `width: 100%`, ảnh sản phẩm full-width, giảm padding và cỡ chữ tiêu đề.
 
 ## 2. Cấu trúc thư mục
 
