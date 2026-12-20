@@ -1,0 +1,11 @@
+# Bản nén / artifact không nộp cùng mã nguồn
+*.zip
+
+# Môi trường & hệ điều hành
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Thư mục nháp riêng của cá nhân
+ví dụ/
