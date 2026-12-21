@@ -41,3 +41,9 @@ ex20/
 | Trường | Trường Đại học Thủy lợi (TLU) |
 
 ![Phòng thí nghiệm hiệu ứng ảnh](./images/hoahong.gif)
+
+![Giao diện bài tập trên desktop](./screenshots/preview.png)
+
+![Giao diện bài tập trên màn hình 390px](./screenshots/preview-mobile.png)
+
+> Ảnh chụp bằng Chrome ở hai độ rộng 1280px (desktop) và 390px (mobile); file gốc nằm trong `ex20/screenshots/`.
