@@ -51,4 +51,8 @@ ex27/
 
 ![Hang Sơn Đoòng](./images/2-son-doong.jpg)
 
-> Ghi chú: ảnh chụp toàn trang (lưới thẻ + accordion + dialog đang mở) lưu tại `ex27/screenshots/preview.png`.
+![Giao diện bài tập trên desktop](./screenshots/preview.png)
+
+![Giao diện bài tập trên màn hình 390px](./screenshots/preview-mobile.png)
+
+> Ảnh chụp bằng Chrome ở hai độ rộng 1280px (desktop) và 390px (mobile); file gốc nằm trong `ex27/screenshots/`.
