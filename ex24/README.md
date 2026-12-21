@@ -42,6 +42,8 @@ ex24/
 | Lớp | 67TTNT1 - Ngành Trí tuệ Nhân tạo và Khoa học Dữ liệu |
 | Trường | Trường Đại học Thủy lợi (TLU) |
 
-![Bảng giá khoá học](./screenshots/preview.png)
+![Giao diện bài tập trên desktop](./screenshots/preview.png)
 
-> Ghi chú: chụp màn hình toàn bộ bảng giá và lưu tại `ex24/screenshots/preview.png`.
+![Giao diện bài tập trên màn hình 390px](./screenshots/preview-mobile.png)
+
+> Ảnh chụp bằng Chrome ở hai độ rộng 1280px (desktop) và 390px (mobile); file gốc nằm trong `ex24/screenshots/`.
