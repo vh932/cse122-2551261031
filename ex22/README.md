@@ -40,6 +40,8 @@ ex22/
 | Lớp | 67TTNT1 - Ngành Trí tuệ Nhân tạo và Khoa học Dữ liệu |
 | Trường | Trường Đại học Thủy lợi (TLU) |
 
-![Giao diện Sáng / Tối](./screenshots/preview.png)
+![Giao diện bài tập trên desktop](./screenshots/preview.png)
 
-> Ghi chú: lưu ảnh chụp màn hình tại `ex22/screenshots/preview.png` để hiển thị ảnh minh họa.
+![Giao diện bài tập trên màn hình 390px](./screenshots/preview-mobile.png)
+
+> Ảnh chụp bằng Chrome ở hai độ rộng 1280px (desktop) và 390px (mobile); file gốc nằm trong `ex22/screenshots/`.
