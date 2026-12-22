@@ -1,0 +1,4 @@
+/* Giới hạn chiều rộng container chính */
+.container {
+  max-width: 900px;
+}
