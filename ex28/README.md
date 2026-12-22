@@ -49,3 +49,10 @@ Nhấp đúp vào tệp `ex28/index.html` (cần kết nối Internet để tả
 ![Thác Bản Giốc](./images/3-thac-ban-gioc.jpg)
 
 > Ghi chú: có thể bổ sung ảnh chụp toàn trang (Carousel + Tabs) tại `ex28/screenshots/preview.png`.
+
+## 5. Ảnh chụp màn hình
+
+> Chỗ giữ chỗ — hãy chụp ảnh thực tế lưu vào `screenshots/desktop.png` (`1280px`) và `screenshots/mobile.png` (`390px`).
+
+- Desktop (1280px): `screenshots/desktop.png`
+- Mobile (390px): `screenshots/mobile.png`
