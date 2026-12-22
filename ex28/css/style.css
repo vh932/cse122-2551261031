@@ -2,3 +2,9 @@
 .container {
   max-width: 900px;
 }
+
+/* Định dạng ảnh trong carousel */
+#trinh .carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
