@@ -9,3 +9,5 @@ desktop.ini
 
 # Thư mục nháp riêng của cá nhân
 ví dụ/
+
+*.tmp
