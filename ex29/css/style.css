@@ -2,3 +2,9 @@
 .container {
   max-width: 960px;
 }
+
+/* Giữ các ô bảng không bị gãy dòng quá xấu trên màn hình hẹp */
+.table th,
+.table td {
+  white-space: nowrap;
+}
