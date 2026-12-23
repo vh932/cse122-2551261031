@@ -1,0 +1,4 @@
+/* Giới hạn độ rộng tối đa và căn chỉnh thoáng cho khung bảng */
+.container {
+  max-width: 960px;
+}
