@@ -42,3 +42,10 @@ Nhấp đúp vào tệp `ex29/index.html` (cần kết nối Internet để tả
 ## 5. Ảnh chụp giao diện
 
 > Ghi chú: Bài tập này không sử dụng ảnh ngoài. Chụp màn hình trình duyệt khi mở `ex29/index.html` và lưu tại `ex29/screenshots/preview.png` để đính kèm báo cáo.
+
+## 5. Ảnh chụp màn hình
+
+> Chỗ giữ chỗ — hãy chụp ảnh thực tế lưu vào `screenshots/desktop.png` (`1280px`) và `screenshots/mobile.png` (`390px`).
+
+- Desktop (1280px): `screenshots/desktop.png`
+- Mobile (390px): `screenshots/mobile.png`
