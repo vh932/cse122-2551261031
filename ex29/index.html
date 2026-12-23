@@ -104,5 +104,57 @@
 
   <!-- Bootstrap 6.0.0-alpha.2 JS (module) -->
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Tương tác chuyển trang -->
+  <script type="module">
+    const pageItems = Array.from(document.querySelectorAll('.pagination .page-item[data-page]'));
+    const prevItem = document.getElementById('prev-page');
+    const nextItem = document.getElementById('next-page');
+    const prevLink = prevItem.querySelector('.page-link');
+    const nextLink = nextItem.querySelector('.page-link');
+    const totalPages = pageItems.length;
+    let currentPage = 1;
+
+    function updatePagination(page) {
+      currentPage = Math.min(Math.max(page, 1), totalPages);
+
+      pageItems.forEach((item) => {
+        const link = item.querySelector('.page-link');
+        const isActive = Number(item.dataset.page) === currentPage;
+        item.classList.toggle('active', isActive);
+        if (isActive) {
+          link.setAttribute('aria-current', 'page');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+
+      const isFirst = currentPage === 1;
+      const isLast = currentPage === totalPages;
+
+      prevItem.classList.toggle('disabled', isFirst);
+      prevLink.setAttribute('aria-disabled', String(isFirst));
+
+      nextItem.classList.toggle('disabled', isLast);
+      nextLink.setAttribute('aria-disabled', String(isLast));
+    }
+
+    pageItems.forEach((item) => {
+      item.querySelector('.page-link').addEventListener('click', (event) => {
+        event.preventDefault();
+        updatePagination(Number(item.dataset.page));
+      });
+    });
+
+    prevLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      if (currentPage > 1) updatePagination(currentPage - 1);
+    });
+
+    nextLink.addEventListener('click', (event) => {
+      event.preventDefault();
+      if (currentPage < totalPages) updatePagination(currentPage + 1);
+    });
+  </script>
 </body>
 </html>
