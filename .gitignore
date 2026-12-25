@@ -11,3 +11,5 @@ desktop.ini
 ví dụ/
 
 *.tmp
+*.bak
+.env
