@@ -2,3 +2,8 @@
 .sidebar {
   width: 230px;
 }
+
+/* Chiều cao thanh tiến độ trong các thẻ KPI */
+.progress {
+  --bs-progress-height: 6px;
+}
